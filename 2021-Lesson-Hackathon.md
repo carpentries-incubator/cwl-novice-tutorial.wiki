@@ -1,3 +1,12 @@
+# Organizers
+- Michael R. Crusoe
+- Fotis Psomopoulos
+- Renato Alves
+- Toby Hodges
+- Hervé Ménager
+- Peter van Heusden
+- Celia van Gelder
+
 # Day 1
 - 30 minutes intro / state of the lesson
   - Episodes/lessons are in place, learning outcomes are sketched, learner profiles are complete
