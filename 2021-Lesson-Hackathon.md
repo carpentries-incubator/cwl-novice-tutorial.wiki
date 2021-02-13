@@ -20,7 +20,7 @@
   - Review PRs from other groups
 - 30 minute wrap up session
 - Facilitators will rotate as need be
-# Day 2, 2021-02-23
+# Day 2, 2021-03-23
 - Optional hours are up to each individual; Toby Hodges and Michael R. Crusoe will be available starting from [09:00 Central European Time](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=3&day=23&hour=9&min=0&sec=0&p1=37&p2=43&p3=152)
 - Core hours are [13:00](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=3&day=23&hour=12&min=0&sec=0&p1=37&p2=43&p3=152) -17:00 central european time 
 - 15 minutes convening
