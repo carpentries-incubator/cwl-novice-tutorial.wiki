@@ -53,7 +53,6 @@ Facilitators will rotate as need be
 - When exercises are finished, write teaching material
 - Review PRs from other groups
 - Summarize results for reporting in the Wrap-up session
-## 16:00  Wrap up
+## 16:30  Wrap up
 - Each group reports back about what has been done and plans for Day 2.
-## 16:30 Next steps after the lesson hackathon
 ## 17.00 Closing
